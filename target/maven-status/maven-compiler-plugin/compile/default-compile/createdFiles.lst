@@ -1,0 +1,7 @@
+com\booking\qa\utility\TestUtils.class
+com\booking\qa\pages\SuiteRoomPage.class
+com\booking\qa\base\TestBase.class
+com\booking\qa\pages\HomePage.class
+com\booking\qa\pages\SingleRoomPage.class
+com\booking\qa\pages\AdminPage.class
+com\booking\qa\pages\DoubleRoomPage.class
