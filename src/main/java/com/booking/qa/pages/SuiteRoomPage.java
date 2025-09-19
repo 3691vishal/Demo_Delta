@@ -3,8 +3,8 @@ package com.booking.qa.pages;
 public class SuiteRoomPage {
 
 	
-	//write elements below
-	//Initialize the elements with pageFactory method
-	
+	//call super constructor
+			//add Before & After method (same as in HomePageTest)
+			//add testcases
 	
 }

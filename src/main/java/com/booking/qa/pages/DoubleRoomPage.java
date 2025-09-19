@@ -3,7 +3,9 @@ package com.booking.qa.pages;
 public class DoubleRoomPage {
 	
 	
-	//write elements below
-	//Initialize the elements with pageFactory method
+		//call super constructor
+		//add Before & After method (same as in HomePageTest)
+		//add testcases 
+	
 
 }
